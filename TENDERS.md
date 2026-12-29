@@ -1,6 +1,6 @@
 # Open EU, UK and US Government IT & Software Tenders
 
-Snapshot refreshed: `2026-12-29T16:01:26Z` | Deduplicated open tenders sampled: **503** across 12 European & US markets | Powered by [BidFinder (bidsdato.com)](https://bidsdato.com/?utm_source=github&utm_medium=repo&utm_campaign=eu-us-gov-it-tenders-2027).
+Snapshot refreshed: `2026-12-29T16:02:48Z` | Deduplicated open tenders sampled: **503** across 12 European & US markets | Powered by [BidFinder (bidsdato.com)](https://bidsdato.com/?utm_source=github&utm_medium=repo&utm_campaign=eu-us-gov-it-tenders-2027).
 
 | Country | Title | Buyer | Estimated Value | Deadline | Link |
 |---|---|---|---|---|---|

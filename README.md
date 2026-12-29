@@ -4,7 +4,7 @@ A weekly-updated open dataset of live public-sector **IT, software, cloud, and c
 
 ## Live Snapshot
 
-- **Dataset refreshed (UTC):** `2026-12-29T16:01:26Z`
+- **Dataset refreshed (UTC):** `2026-12-29T16:02:48Z`
 - **Live open IT & software tenders across 12 tracked markets:** 2,210 (191 closing within 7 days)
 - **Sampled open tenders in this repo:** 503 (236 with stated estimated contract value)
 - **Browse all 17 countries, email alerts & AI MCP connector:** [bidsdato.com](https://bidsdato.com/?utm_source=github&utm_medium=repo&utm_campaign=eu-us-gov-it-tenders-2027) | [Tender PDF checker](https://bidsdato.com/check-tender?utm_source=github&utm_medium=repo&utm_campaign=eu-us-gov-it-tenders-2027) | [Claude / ChatGPT MCP](https://bidsdato.com/connect?utm_source=github&utm_medium=repo&utm_campaign=eu-us-gov-it-tenders-2027)
