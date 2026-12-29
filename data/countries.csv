@@ -1,0 +1,13 @@
+country_code,country,open_it_tenders,closing_7d,stated_total,sampled_rows,source,canonical_url
+ES,Spain,426,55,8.456 M€,40,TED & PLACSP,https://bidsdato.com/es/categoria/it-software
+DE,Germany,423,38,"1,1 Mrd. €",40,TED & Datenservice Oeffentlicher Einkauf,https://bidsdato.com/de/branche/it-software
+FR,France,353,30,"3,1 Md€",40,TED & BOAMP,https://bidsdato.com/fr/categorie/it-software
+NL,Netherlands,344,12,"€ 6,3 mld",40,TED & TenderNed (CC0),https://bidsdato.com/nl/sector/it-software
+US,United States,117,30,,40,SAM.gov,https://bidsdato.com/us/category/it-software
+IT,Italy,113,3,"4,9 mld €",40,TED & ANAC,https://bidsdato.com/it/settore/it-software
+UK,United Kingdom,111,4,£1.8bn,40,Find a Tender & Contracts Finder (OGL v3.0),https://bidsdato.com/uk/category/it-software
+BE,Belgium,105,3,"3,7 Md€",40,TED,https://bidsdato.com/be/categorie/it-software
+PT,Portugal,66,12,"85,1 M€",40,TED,https://bidsdato.com/pt/categoria/it-software
+CH,Switzerland,63,0,,40,TED,https://bidsdato.com/ch/branche/it-software
+IE,Ireland,49,2,€1.7bn,40,TED,https://bidsdato.com/ie/category/it-software
+AT,Austria,40,2,"28,6 Mio. €",40,TED,https://bidsdato.com/at/branche/it-software

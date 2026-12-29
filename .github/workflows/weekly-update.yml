@@ -1,0 +1,40 @@
+name: Weekly EU, UK and US Government IT Tenders Update
+
+on:
+  schedule:
+    - cron: "15 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-eu-us-gov-it-tenders-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh EU, UK and US IT tenders dataset
+        run: python3 scripts/update.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ README.md TENDERS.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ README.md TENDERS.md
+            git commit -m "Update EU, UK and US government IT tenders dataset ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No dataset changes detected."
+          fi
